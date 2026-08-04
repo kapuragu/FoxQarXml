@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <ArchiveFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:type="QarFile" Name="chunk0.dat" Flags="3146208" Version="1">
   <Entries>
-    <Entry Key="3564885864" Encryption="3824742374" FilePath="/foxfs.dat" Compressed="false" MetaFlag="true" Version="1" DataHash="ypr1QP+kpIUnmCZ0EvSZzQ==" />
+    <Entry Key="3564885864" Encryption="3824742374" FilePath="/foxfs.dat" Compressed="false" MetaFlag="true" Version="1" DataHash="sYIvSpYMY2TODWfmwanxfA==" />
     <Entry Key="1239161930" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/Entity.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="vIIf84Mwji1OsowQUI6p1w==" />
     <Entry Key="1873812432" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/LightUtility.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="PpRGc+jzu3Z4In36bQGP2Q==" />
     <Entry Key="3361273929" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/Pad.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="rg+i5G+/JrdkWKQBnMoMjg==" />
