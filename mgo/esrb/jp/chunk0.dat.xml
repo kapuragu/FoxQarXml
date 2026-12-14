@@ -6,7 +6,7 @@
     <Entry Key="1873812432" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/LightUtility.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="PpRGc+jzu3Z4In36bQGP2Q==" />
     <Entry Key="3361273929" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/Pad.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="rg+i5G+/JrdkWKQBnMoMjg==" />
     <Entry Key="593695556" Encryption="3824742374" FilePath="/Fox/Scripts/Classes/Scene.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="tG0BFmxindlsDRC56ZT3XA==" />
-    <Entry Hash="1794089364600280465" Key="66125828" Encryption="3824742374" FilePath="1e2c5884e5591.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="XvN9OA7nt0/DX2q/VfEJuQ==" />
+    <Entry Key="66125828" Encryption="3824742374" FilePath="/Fox/Scripts/Geo/GeoDebugColorSetting.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="XvN9OA7nt0/DX2q/VfEJuQ==" />
     <Entry Key="268406544" Encryption="3824742374" FilePath="/Fox/Scripts/Gr/gr_init.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="Amhx9oNn2Bw7reGLB0eeUQ==" />
     <Entry Key="2785280071" Encryption="3824742374" FilePath="/Fox/Scripts/Gr/gr_init_dx11.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="PNAGyCQPe50821DqvUNLoA==" />
     <Entry Key="271654673" Encryption="3824742374" FilePath="/Fox/Scripts/Language/LanguageInit.lua" Compressed="false" MetaFlag="true" Version="1" DataHash="HcBXsk81Q20vCdglit+smA==" />
@@ -325,24 +325,24 @@
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_config2.fpk" Compressed="true" Version="1" DataHash="7XppNbafvRNNp4liUQzkzg==" />
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_config2.fpkd" Compressed="true" Version="1" DataHash="Tf25ErhvAQSrbsQrqganXA==" />
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_config2.pftxs" Compressed="false" Version="1" DataHash="CejvAfAGmMzMWPdX2vpYQg==" />
-    <Entry Hash="5920755097356969856" FilePath="2bf643c0ba780.fpk" Compressed="true" Version="1" DataHash="6HCBUQ/YvmWDWuTgvVLwLw==" />
-    <Entry Hash="17100941172304226176" FilePath="2bf643c0ba780.fpkd" Compressed="true" Version="1" DataHash="vh0dcUKl3FPfXO8HfaemJQ==" />
-    <Entry Hash="12896830920153868160" FilePath="2bf643c0ba780.pftxs" Compressed="false" Version="1" DataHash="LFy9yzv8d36UGGC6FwgwVg==" />
-    <Entry Hash="5920794308657251353" FilePath="2e30dd3ab8419.fpk" Compressed="true" Version="1" DataHash="KU6HrG5gKsEneL39I3NjCA==" />
-    <Entry Hash="17100980383604507673" FilePath="2e30dd3ab8419.fpkd" Compressed="true" Version="1" DataHash="uXkA0MeF9Epi4McL/y9ZMQ==" />
-    <Entry Hash="12896870131454149657" FilePath="2e30dd3ab8419.pftxs" Compressed="false" Version="1" DataHash="LFy9yzv8d36UGGC6FwgwVg==" />
-    <Entry Hash="5920010552892493829" FilePath="1a3b77b89005.fpk" Compressed="true" Version="1" DataHash="YJ6qApqUZro3sLUpq6e4LA==" />
-    <Entry Hash="17100196627839750149" FilePath="1a3b77b89005.fpkd" Compressed="true" Version="1" DataHash="8Frw+UBhDvsgZip0ueUBqA==" />
-    <Entry Hash="12896086375689392133" FilePath="1a3b77b89005.pftxs" Compressed="false" Version="1" DataHash="QOWvgqtYRyrJC/WrXXgVLA==" />
-    <Entry Hash="5920488821084922684" FilePath="1cd36f570233c.fpk" Compressed="true" Version="1" DataHash="1VPUkPvZwSBQoQepQiHsVQ==" />
-    <Entry Hash="17100674896032179004" FilePath="1cd36f570233c.fpkd" Compressed="true" Version="1" DataHash="34i7b5b3cr6bmtVcHPL16A==" />
-    <Entry Hash="12896564643881820988" FilePath="1cd36f570233c.pftxs" Compressed="false" Version="1" DataHash="AM8m6qV8vO8DDk1C8sa9eg==" />
-    <Entry Hash="5920096530289544666" FilePath="686da3ee4dda.fpk" Compressed="true" Version="1" DataHash="NTSBF/7ZYVAllWxtaZ0CSg==" />
-    <Entry Hash="17100282605236800986" FilePath="686da3ee4dda.fpkd" Compressed="true" Version="1" DataHash="VPxqL30t1MCziRh9ISPKVg==" />
-    <Entry Hash="12896172353086442970" FilePath="686da3ee4dda.pftxs" Compressed="false" Version="1" DataHash="amO2pxGjNjF9NW3cNkxquA==" />
-    <Entry Hash="5920796654175577720" FilePath="2e52fef74e678.fpk" Compressed="true" Version="1" DataHash="Itzqck7Re4sSdUaI3cCD+A==" />
-    <Entry Hash="17100982729122834040" FilePath="2e52fef74e678.fpkd" Compressed="true" Version="1" DataHash="MDweAhztlNKcRbGxoDrVmA==" />
-    <Entry Hash="12896872476972476024" FilePath="2e52fef74e678.pftxs" Compressed="false" Version="1" DataHash="amO2pxGjNjF9NW3cNkxquA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs1.fpk" Compressed="true" Version="1" DataHash="6HCBUQ/YvmWDWuTgvVLwLw==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs1.fpkd" Compressed="true" Version="1" DataHash="vh0dcUKl3FPfXO8HfaemJQ==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs1.pftxs" Compressed="false" Version="1" DataHash="LFy9yzv8d36UGGC6FwgwVg==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs2.fpk" Compressed="true" Version="1" DataHash="KU6HrG5gKsEneL39I3NjCA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs2.fpkd" Compressed="true" Version="1" DataHash="uXkA0MeF9Epi4McL/y9ZMQ==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_docs2.pftxs" Compressed="false" Version="1" DataHash="LFy9yzv8d36UGGC6FwgwVg==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile1.fpk" Compressed="true" Version="1" DataHash="YJ6qApqUZro3sLUpq6e4LA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile1.fpkd" Compressed="true" Version="1" DataHash="8Frw+UBhDvsgZip0ueUBqA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile1.pftxs" Compressed="false" Version="1" DataHash="QOWvgqtYRyrJC/WrXXgVLA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile2.fpk" Compressed="true" Version="1" DataHash="1VPUkPvZwSBQoQepQiHsVQ==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile2.fpkd" Compressed="true" Version="1" DataHash="34i7b5b3cr6bmtVcHPL16A==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_missile2.pftxs" Compressed="false" Version="1" DataHash="AM8m6qV8vO8DDk1C8sa9eg==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal1.fpk" Compressed="true" Version="1" DataHash="NTSBF/7ZYVAllWxtaZ0CSg==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal1.fpkd" Compressed="true" Version="1" DataHash="VPxqL30t1MCziRh9ISPKVg==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal1.pftxs" Compressed="false" Version="1" DataHash="amO2pxGjNjF9NW3cNkxquA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal2.fpk" Compressed="true" Version="1" DataHash="Itzqck7Re4sSdUaI3cCD+A==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal2.fpkd" Compressed="true" Version="1" DataHash="MDweAhztlNKcRbGxoDrVmA==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/attack/dynamic_attack_afda_terminal2.pftxs" Compressed="false" Version="1" DataHash="amO2pxGjNjF9NW3cNkxquA==" />
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/deathmatch/dynamic_tdm_afda_01.fpk" Compressed="true" Version="1" DataHash="/y5aYQoNnUOej/JbKZpa5A==" />
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/deathmatch/dynamic_tdm_afda_01.fpkd" Compressed="true" Version="1" DataHash="VXRMZ/LiT/cbIaV6r/5y8w==" />
     <Entry FilePath="/Assets/mgo/pack/location/afda/pack_dynamic/deathmatch/dynamic_tdm_afda_01.pftxs" Compressed="false" Version="1" DataHash="hbmFBev25gJ+EH0VYX6S3g==" />
@@ -464,12 +464,12 @@
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_config2.fpk" Compressed="true" Version="1" DataHash="vM69RyeGZaFxi9KeLDB5yA==" />
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_config2.fpkd" Compressed="true" Version="1" DataHash="cya7lzb1hdHkEQtlmkMbUw==" />
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_config2.pftxs" Compressed="false" Version="1" DataHash="/JjBf4WjVaEJc8NoaEE0rg==" />
-    <Entry Hash="5920211804082075685" FilePath="d144e962f825.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
-    <Entry Hash="17100397879029332005" FilePath="d144e962f825.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
-    <Entry Hash="5920786056326355507" FilePath="2db8c6e6b1a33.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
-    <Entry Hash="17100972131273611827" FilePath="2db8c6e6b1a33.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
-    <Entry Hash="5921023069400757513" FilePath="3b31c56867509.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
-    <Entry Hash="17101209144348013833" FilePath="3b31c56867509.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs1.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs1.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs2.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs2.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs3.fpk" Compressed="true" Version="1" DataHash="yB5zTqSoMaCpY/p+SG9U9g==" />
+    <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/attack/dynamic_attack_afn0_docs3.fpkd" Compressed="true" Version="1" DataHash="38rXHkaSBprBS1+A1TtPsw==" />
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/deathmatch/dynamic_tdm_afn0_01.fpk" Compressed="true" Version="1" DataHash="41a2ZFc15kfPw9hdNVvF3w==" />
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/deathmatch/dynamic_tdm_afn0_01.fpkd" Compressed="true" Version="1" DataHash="vH2s9MXHkkCqBIEFGPECuA==" />
     <Entry FilePath="/Assets/mgo/pack/location/afn0/pack_dynamic/deathmatch/dynamic_tdm_afn0_01.pftxs" Compressed="false" Version="1" DataHash="nCzy0y6CmDhHLnGRBEZZ7g==" />
