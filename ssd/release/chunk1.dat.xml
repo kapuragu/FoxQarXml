@@ -1571,9 +1571,9 @@
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/mafr/small_lod1/156/mafr_slod1_156_132.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/mafr/small_lod1/156/mafr_slod1_156_136.fpk" Compressed="true" Version="2" DataHash="oyd6T8I2hsKFHdQRxl2wzg==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/mafr/small_lod1/156/mafr_slod1_156_136.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
-    <Entry Hash="5920209474945255400" FilePath="cf269e0387e8.fpk" Compressed="true" Version="2" DataHash="2I+fQkqpMKGO/9rvVNebmg==" />
-    <Entry Hash="17100395549892511720" FilePath="cf269e0387e8.fpkd" Compressed="true" Version="2" DataHash="tSB5y9/tenQGMQhImDsaHA==" />
-    <Entry Hash="12896285297742153704" FilePath="cf269e0387e8.pftxs" Compressed="false" Version="2" DataHash="41EhRxN+rkJ+STZFfcOx7g==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/large_lod1/pfcamp/spfc_llod1_pfcamp.fpk" Compressed="true" Version="2" DataHash="2I+fQkqpMKGO/9rvVNebmg==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/large_lod1/pfcamp/spfc_llod1_pfcamp.fpkd" Compressed="true" Version="2" DataHash="tSB5y9/tenQGMQhImDsaHA==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/large_lod1/pfcamp/spfc_llod1_pfcamp.pftxs" Compressed="false" Version="2" DataHash="41EhRxN+rkJ+STZFfcOx7g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod0/128/spfc_slod0_128_128.fpk" Compressed="true" Version="2" DataHash="RxTLkqjqVdybBI99aVh2WQ==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod0/128/spfc_slod0_128_128.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod0/128/spfc_slod0_128_130.fpk" Compressed="true" Version="2" DataHash="JgJkja79fsS0VXmnHWSRaA==" />
@@ -1690,11 +1690,11 @@
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod1/140/spfc_slod1_140_140.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod1/140/spfc_slod1_140_144.fpk" Compressed="true" Version="2" DataHash="43GYKFeVAPTQuOyVugafLQ==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/spfc/small_lod1/140/spfc_slod1_140_144.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
-    <Entry Hash="5920786398705388422" FilePath="2dbdc25cc8b86.fpk" Compressed="true" Version="2" DataHash="bRPRY4QrZlSmUcB2xCkhxw==" />
-    <Entry Hash="17100972473652644742" FilePath="2dbdc25cc8b86.fpkd" Compressed="true" Version="2" DataHash="VEeJgvCe91ZGx/lCfBWv3g==" />
-    <Entry Hash="12896862221502286726" FilePath="2dbdc25cc8b86.pftxs" Compressed="false" Version="2" DataHash="DIJ4VPNLun2ltEuIpmwJYQ==" />
-    <Entry Hash="5920855089846951884" FilePath="31a558ce41fcc.fpk" Compressed="true" Version="2" DataHash="bgBgp68M9rN1Xz0pgDE5pg==" />
-    <Entry Hash="17101041164794208204" FilePath="31a558ce41fcc.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/large_lod1/pfcamp/ssav_llod1_pfcamp.fpk" Compressed="true" Version="2" DataHash="bRPRY4QrZlSmUcB2xCkhxw==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/large_lod1/pfcamp/ssav_llod1_pfcamp.fpkd" Compressed="true" Version="2" DataHash="VEeJgvCe91ZGx/lCfBWv3g==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/large_lod1/pfcamp/ssav_llod1_pfcamp.pftxs" Compressed="false" Version="2" DataHash="DIJ4VPNLun2ltEuIpmwJYQ==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/large_lod1/savannah/ssav_llod1_savannah.fpk" Compressed="true" Version="2" DataHash="bgBgp68M9rN1Xz0pgDE5pg==" />
+    <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/large_lod1/savannah/ssav_llod1_savannah.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/small_lod0/128/ssav_slod0_128_128.fpk" Compressed="true" Version="2" DataHash="P/cIGXLksWoGMuLpjPQTew==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/small_lod0/128/ssav_slod0_128_128.fpkd" Compressed="true" Version="2" DataHash="/TPe/+RefwnwQ79r74Nx8g==" />
     <Entry FilePath="/Assets/ssd/pack/environ/stagelow/ssav/small_lod0/128/ssav_slod0_128_130.fpk" Compressed="true" Version="2" DataHash="dDP+vlCbadgqLjruFCEb+A==" />
@@ -4585,8 +4585,8 @@
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_base2.fpk" Compressed="true" Version="2" DataHash="BCnm8pZBO4Vbx2CSpVT81w==" />
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_base2.fpkd" Compressed="true" Version="2" DataHash="qRLVbzUNIxVuwl/7ChVKIQ==" />
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_base2.pftxs" Compressed="false" Version="2" DataHash="m3jvYJ29pJcoiSSVM6qjSw==" />
-    <Entry Hash="5920619639262890815" FilePath="2443170774b3f.fpk" Compressed="true" Version="2" DataHash="oyd6T8I2hsKFHdQRxl2wzg==" />
-    <Entry Hash="17100805714210147135" FilePath="2443170774b3f.fpkd" Compressed="true" Version="2" DataHash="q/R5sIA1v6QyjDq8cFlwBQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_dungeon1.fpk" Compressed="true" Version="2" DataHash="oyd6T8I2hsKFHdQRxl2wzg==" />
+    <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_dungeon1.fpkd" Compressed="true" Version="2" DataHash="q/R5sIA1v6QyjDq8cFlwBQ==" />
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_dungeon2.fpk" Compressed="true" Version="2" DataHash="7J3b2tnY0q14S81EFgqifA==" />
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_dungeon2.fpkd" Compressed="true" Version="2" DataHash="bwa/FRUFaHhvUTNeSOqSAw==" />
     <Entry FilePath="/Assets/ssd/pack/location/afgh/pack_large/afgh_dungeon2.pftxs" Compressed="false" Version="2" DataHash="PwYYEUs4yJLhUgSCUM+KNQ==" />
@@ -11610,12 +11610,12 @@
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_large/spfc_pfCamp.fpk" Compressed="true" Version="2" DataHash="zPoq2lvo47p/9pWmCazQ/A==" />
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_large/spfc_pfCamp.fpkd" Compressed="true" Version="2" DataHash="1qVJMAjVjqds1yOtnK+16A==" />
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_large/spfc_pfCamp.pftxs" Compressed="false" Version="2" DataHash="YNPfrt0WnclXQf6pBfAjlQ==" />
-    <Entry Hash="5920847851255368623" FilePath="313c02f360baf.fpk" Compressed="true" Version="2" DataHash="BWoZ8/5mEEls8mdDDx9k+Q==" />
-    <Entry Hash="17101033926202624943" FilePath="313c02f360baf.fpkd" Compressed="true" Version="2" DataHash="8cpjDUehDDeEeCKe3KRmVw==" />
-    <Entry Hash="5920248223402625900" FilePath="f264720d0b6c.fpk" Compressed="true" Version="2" DataHash="G/OKpZ3ytq4F0vZhiL1rnw==" />
-    <Entry Hash="17100434298349882220" FilePath="f264720d0b6c.fpkd" Compressed="true" Version="2" DataHash="cbRq5Xeusr792koRVrn6Zw==" />
-    <Entry Hash="5920480580727958863" FilePath="1c5b859e36d4f.fpk" Compressed="true" Version="2" DataHash="5N8/xfYsDxGxj8gnDVO8oQ==" />
-    <Entry Hash="17100666655675215183" FilePath="1c5b859e36d4f.fpkd" Compressed="true" Version="2" DataHash="y5Kt3FidWMbRRaZH1papGA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_138_141.fpk" Compressed="true" Version="2" DataHash="BWoZ8/5mEEls8mdDDx9k+Q==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_138_141.fpkd" Compressed="true" Version="2" DataHash="8cpjDUehDDeEeCKe3KRmVw==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_139_140.fpk" Compressed="true" Version="2" DataHash="G/OKpZ3ytq4F0vZhiL1rnw==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_139_140.fpkd" Compressed="true" Version="2" DataHash="cbRq5Xeusr792koRVrn6Zw==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_140_142.fpk" Compressed="true" Version="2" DataHash="5N8/xfYsDxGxj8gnDVO8oQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_luxury/spfc_luxury_140_142.fpkd" Compressed="true" Version="2" DataHash="y5Kt3FidWMbRRaZH1papGA==" />
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_mission/large/pfCamp/spfc_pfCamp_digger_c01.fpk" Compressed="true" Version="2" DataHash="c7b3Kmt1XYtXacjEfTibZg==" />
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_mission/large/pfCamp/spfc_pfCamp_digger_c01.fpkd" Compressed="true" Version="2" DataHash="UiDt1oCSM6BNMIGffqNYxQ==" />
     <Entry FilePath="/Assets/ssd/pack/location/spfc/pack_mission/large/pfCamp/spfc_pfCamp_digger_c01.pftxs" Compressed="false" Version="2" DataHash="Yt/s/Qn0r90ypuenEka3BQ==" />
@@ -12109,20 +12109,20 @@
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_large/ssav_savannah.fpk" Compressed="true" Version="2" DataHash="kEeVjI9xXE9S5PVMgJkTxg==" />
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_large/ssav_savannah.fpkd" Compressed="true" Version="2" DataHash="ax1R99THZ11sBnzjtz/6UQ==" />
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_large/ssav_savannah.pftxs" Compressed="false" Version="2" DataHash="wjdm3Zh9MgxjVYveJI508w==" />
-    <Entry Hash="5920708009345139945" FilePath="29490b3d3c4e9.fpk" Compressed="true" Version="2" DataHash="PjMyHZxFvcam4SA4NJNv3g==" />
-    <Entry Hash="17100894084292396265" FilePath="29490b3d3c4e9.fpkd" Compressed="true" Version="2" DataHash="5iMKtksWLFBEh7ztJ5gkIg==" />
-    <Entry Hash="5920778674607172316" FilePath="2d4d5bdab2adc.fpk" Compressed="true" Version="2" DataHash="p2PfL0YTmUFvBFfl0Fn+CA==" />
-    <Entry Hash="17100964749554428636" FilePath="2d4d5bdab2adc.fpkd" Compressed="true" Version="2" DataHash="thshiJo59QnwX4N/aFT+GA==" />
-    <Entry Hash="5920668346797379084" FilePath="2707e0bc1ce0c.fpk" Compressed="true" Version="2" DataHash="ym0OR8er4jA9nX5q8kEwkQ==" />
-    <Entry Hash="17100854421744635404" FilePath="2707e0bc1ce0c.fpkd" Compressed="true" Version="2" DataHash="YE8N9La/pmgYqUeCYpDkwQ==" />
-    <Entry Hash="5920805375340097262" FilePath="2ed1e7d5eaeee.fpk" Compressed="true" Version="2" DataHash="8MEKqQNgstZQGLdTfJRoPA==" />
-    <Entry Hash="17100991450287353582" FilePath="2ed1e7d5eaeee.fpkd" Compressed="true" Version="2" DataHash="RH7f2vahrEfcbSdPxjWTTQ==" />
-    <Entry Hash="5920331083353766510" FilePath="13dc0c8013a6e.fpk" Compressed="true" Version="2" DataHash="YH3xCnChPwrHOEXetNQujA==" />
-    <Entry Hash="17100517158301022830" FilePath="13dc0c8013a6e.fpkd" Compressed="true" Version="2" DataHash="3c5oq+YpJVxdHCbHYRabVA==" />
-    <Entry Hash="5920804183370526420" FilePath="2ec08f6726ed4.fpk" Compressed="true" Version="2" DataHash="+DCEIqelmQUEoNNDg0U5GQ==" />
-    <Entry Hash="17100990258317782740" FilePath="2ec08f6726ed4.fpkd" Compressed="true" Version="2" DataHash="Ytg5F+e/mDkf62SAaGVnTQ==" />
-    <Entry Hash="5920355880943539828" FilePath="1544e6b88d674.fpk" Compressed="true" Version="2" DataHash="/Eiz32l8SFqZfKO4mlyuPg==" />
-    <Entry Hash="17100541955890796148" FilePath="1544e6b88d674.fpkd" Compressed="true" Version="2" DataHash="mrVm1NPHXDv20Qc8mDmO8Q==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_137_131.fpk" Compressed="true" Version="2" DataHash="PjMyHZxFvcam4SA4NJNv3g==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_137_131.fpkd" Compressed="true" Version="2" DataHash="5iMKtksWLFBEh7ztJ5gkIg==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_137_133.fpk" Compressed="true" Version="2" DataHash="p2PfL0YTmUFvBFfl0Fn+CA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_137_133.fpkd" Compressed="true" Version="2" DataHash="thshiJo59QnwX4N/aFT+GA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_138_127.fpk" Compressed="true" Version="2" DataHash="ym0OR8er4jA9nX5q8kEwkQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_138_127.fpkd" Compressed="true" Version="2" DataHash="YE8N9La/pmgYqUeCYpDkwQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_131.fpk" Compressed="true" Version="2" DataHash="8MEKqQNgstZQGLdTfJRoPA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_131.fpkd" Compressed="true" Version="2" DataHash="RH7f2vahrEfcbSdPxjWTTQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_133.fpk" Compressed="true" Version="2" DataHash="YH3xCnChPwrHOEXetNQujA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_133.fpkd" Compressed="true" Version="2" DataHash="3c5oq+YpJVxdHCbHYRabVA==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_134.fpk" Compressed="true" Version="2" DataHash="+DCEIqelmQUEoNNDg0U5GQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_139_134.fpkd" Compressed="true" Version="2" DataHash="Ytg5F+e/mDkf62SAaGVnTQ==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_141_132.fpk" Compressed="true" Version="2" DataHash="/Eiz32l8SFqZfKO4mlyuPg==" />
+    <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_luxury/ssav_luxury_141_132.fpkd" Compressed="true" Version="2" DataHash="mrVm1NPHXDv20Qc8mDmO8Q==" />
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_mission/large/savannah/ssav_savannah_digger_c01.fpk" Compressed="true" Version="2" DataHash="1lw6CciBTYTClClfzNm1Zw==" />
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_mission/large/savannah/ssav_savannah_digger_c01.fpkd" Compressed="true" Version="2" DataHash="Nuhj4i0hu4WKm6cu0T6I4A==" />
     <Entry FilePath="/Assets/ssd/pack/location/ssav/pack_mission/large/savannah/ssav_savannah_digger_c01.pftxs" Compressed="false" Version="2" DataHash="Yt/s/Qn0r90ypuenEka3BQ==" />

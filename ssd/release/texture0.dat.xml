@@ -27,10 +27,10 @@
     <Entry FilePath="/Assets/fox/ui/prefab/ModelAsset/prefab/Pictures/ui_prefab_flat_white.ftex" Compressed="false" Version="2" DataHash="+roPM/3b4laktqW48X0GLA==" />
     <Entry FilePath="/Assets/fox/ui/texture/cm_ui_blank_alp.1.ftexs" Compressed="false" Version="2" DataHash="uBf6QrXNxT3PbDHMgxsQwQ==" />
     <Entry FilePath="/Assets/fox/ui/texture/cm_ui_blank_alp.ftex" Compressed="false" Version="2" DataHash="0KCxmyZN1QO1pVxJ23xNDA==" />
-    <Entry Hash="12880865421120246260" FilePath="206dad17c11f4.1.ftexs" Compressed="false" Version="2" DataHash="4N5hLDDRWrYAuxGkewm4rg==" />
-    <Entry Hash="13074520205097177588" FilePath="206dad17c11f4.2.ftexs" Compressed="false" Version="2" DataHash="bcqjIQ7Z6Qz0DGh89HuvcQ==" />
-    <Entry Hash="6276336567581413876" FilePath="206dad17c11f4.3.ftexs" Compressed="false" Version="2" DataHash="R13Ix9LkdXz67KrVlUF/hQ==" />
-    <Entry Hash="1543053359215022580" FilePath="206dad17c11f4.ftex" Compressed="false" Version="2" DataHash="xLDSEJGVDRUPzjL94ePZEw==" />
+    <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_c00_bsm.1.ftexs" Compressed="false" Version="2" DataHash="4N5hLDDRWrYAuxGkewm4rg==" />
+    <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_c00_bsm.2.ftexs" Compressed="false" Version="2" DataHash="bcqjIQ7Z6Qz0DGh89HuvcQ==" />
+    <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_c00_bsm.3.ftexs" Compressed="false" Version="2" DataHash="R13Ix9LkdXz67KrVlUF/hQ==" />
+    <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_c00_bsm.ftex" Compressed="false" Version="2" DataHash="xLDSEJGVDRUPzjL94ePZEw==" />
     <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_trm.1.ftexs" Compressed="false" Version="2" DataHash="v3dFNwMBWu2J5bnPkYUnIg==" />
     <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_trm.2.ftexs" Compressed="false" Version="2" DataHash="5FCO747nGMdRex2HSZQS7w==" />
     <Entry FilePath="/Assets/ssd/chara/arm/Pictures/arf0_main0_def_trm.3.ftexs" Compressed="false" Version="2" DataHash="0UPS4C1Q3xgfNrL4ts5ttA==" />
@@ -48257,10 +48257,10 @@
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main0_def_srm.2.ftexs" Compressed="false" Version="2" DataHash="pjQAJZ0yQ+9x2c9oW/9VEw==" />
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main0_def_srm.3.ftexs" Compressed="false" Version="2" DataHash="xSgDAUwXPeqjiAz8pjUWRw==" />
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main0_def_srm.ftex" Compressed="false" Version="2" DataHash="YuL2t4D8k7vioWPdwkpvVw==" />
-    <Entry Hash="12880387652447322865" FilePath="5453a17342f1.1.ftexs" Compressed="false" Version="2" DataHash="ZTJ2Q0DI6O7Veixhcu2OGA==" />
-    <Entry Hash="13074042436424254193" FilePath="5453a17342f1.2.ftexs" Compressed="false" Version="2" DataHash="fxt+Hgi/RR4xMKqO9l4vVg==" />
-    <Entry Hash="6275858798908490481" FilePath="5453a17342f1.3.ftexs" Compressed="false" Version="2" DataHash="yJCoRWislz8jWmYenBDGpA==" />
-    <Entry Hash="1542575590542099185" FilePath="5453a17342f1.ftex" Compressed="false" Version="2" DataHash="S2U63fyq6Dm8rH2xlrIelQ==" />
+    <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.1.ftexs" Compressed="false" Version="2" DataHash="ZTJ2Q0DI6O7Veixhcu2OGA==" />
+    <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.2.ftexs" Compressed="false" Version="2" DataHash="fxt+Hgi/RR4xMKqO9l4vVg==" />
+    <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.3.ftexs" Compressed="false" Version="2" DataHash="yJCoRWislz8jWmYenBDGpA==" />
+    <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.ftex" Compressed="false" Version="2" DataHash="S2U63fyq6Dm8rH2xlrIelQ==" />
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt02_main0_def_c00_bsm.1.ftexs" Compressed="false" Version="2" DataHash="QEFDqB4FNMQf+l9DZaNAzQ==" />
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt02_main0_def_c00_bsm.2.ftexs" Compressed="false" Version="2" DataHash="pA1454VGQZKJLjHDrMUKKg==" />
     <Entry FilePath="/Assets/tpp/weapon/put/Pictures/pt02_main0_def_c00_bsm.3.ftexs" Compressed="false" Version="2" DataHash="ROU7oF+K6rtJZ14BVD7YsA==" />
