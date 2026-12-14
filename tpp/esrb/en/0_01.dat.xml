@@ -171,16 +171,16 @@
     <Entry FilePath="/Assets/tpp/chara/dle/Pictures/dle1_suit0_def_nrm.3.ftexs" Compressed="false" Version="1" DataHash="RRehVwJgfKXW9bVsr8ZudA==" />
     <Entry FilePath="/Assets/tpp/chara/dle/Pictures/dle1_suit0_def_srm.2.ftexs" Compressed="false" Version="1" DataHash="n8FNPhhci3N8CrpcfPfNSQ==" />
     <Entry FilePath="/Assets/tpp/chara/dle/Pictures/dle1_suit0_def_srm.3.ftexs" Compressed="false" Version="1" DataHash="ij96U36AVgz5s87k2MseTw==" />
-    <Entry Hash="13074950077400055423" FilePath="38dd243657e7f.2.ftexs" Compressed="false" Version="1" DataHash="sxoU3GXcTvQ9oLVYSb8PHg==" />
-    <Entry Hash="6276766439884291711" FilePath="38dd243657e7f.3.ftexs" Compressed="false" Version="1" DataHash="CGLxBoShYkOOpp5pKD4C/Q==" />
-    <Entry Hash="13074655143519809298" FilePath="281949e3b6f12.2.ftexs" Compressed="false" Version="1" DataHash="PQLJlzcIkCfr1cGVVc+wVQ==" />
-    <Entry Hash="6276471506004045586" FilePath="281949e3b6f12.3.ftexs" Compressed="false" Version="1" DataHash="58BI0c/5dWOdII0IdY0sLA==" />
-    <Entry Hash="13074485204926838934" FilePath="1e705b4c3b896.2.ftexs" Compressed="false" Version="1" DataHash="sshWmt4iPSQaDbDLe68+GQ==" />
-    <Entry Hash="6276301567411075222" FilePath="1e705b4c3b896.3.ftexs" Compressed="false" Version="1" DataHash="xQOpYA4p5GuElUpoTe5A5Q==" />
-    <Entry Hash="13074762977094175671" FilePath="2e3a794208bb7.2.ftexs" Compressed="false" Version="1" DataHash="Ls075C5M4ezgo011x/gVQw==" />
-    <Entry Hash="6276579339578411959" FilePath="2e3a794208bb7.3.ftexs" Compressed="false" Version="1" DataHash="JNhxE4Yf5vVETi8Q0AYUkA==" />
-    <Entry Hash="13074860641226630600" FilePath="33c7ac80ca5c8.2.ftexs" Compressed="false" Version="1" DataHash="9gs/iv5B9Ryz/IYMGbiP/w==" />
-    <Entry Hash="6276677003710866888" FilePath="33c7ac80ca5c8.3.ftexs" Compressed="false" Version="1" DataHash="PbsaIFnN5VfneUxc4Yza8A==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_01_lym.2.ftexs" Compressed="false" Version="1" DataHash="sxoU3GXcTvQ9oLVYSb8PHg==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_01_lym.3.ftexs" Compressed="false" Version="1" DataHash="CGLxBoShYkOOpp5pKD4C/Q==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_02_lym.2.ftexs" Compressed="false" Version="1" DataHash="PQLJlzcIkCfr1cGVVc+wVQ==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_02_lym.3.ftexs" Compressed="false" Version="1" DataHash="58BI0c/5dWOdII0IdY0sLA==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_03_lym.2.ftexs" Compressed="false" Version="1" DataHash="sshWmt4iPSQaDbDLe68+GQ==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_03_lym.3.ftexs" Compressed="false" Version="1" DataHash="xQOpYA4p5GuElUpoTe5A5Q==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_05_lym.2.ftexs" Compressed="false" Version="1" DataHash="Ls075C5M4ezgo011x/gVQw==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_05_lym.3.ftexs" Compressed="false" Version="1" DataHash="JNhxE4Yf5vVETi8Q0AYUkA==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_06_lym.2.ftexs" Compressed="false" Version="1" DataHash="9gs/iv5B9Ryz/IYMGbiP/w==" />
+    <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/cm_06_lym.3.ftexs" Compressed="false" Version="1" DataHash="PbsaIFnN5VfneUxc4Yza8A==" />
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main0_def_c00_bsm.2.ftexs" Compressed="false" Version="1" DataHash="IuzD7hRjRedLdNCzCabXbA==" />
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main0_def_c00_bsm.3.ftexs" Compressed="false" Version="1" DataHash="MXal7FrJAy1ivsjGWChh6A==" />
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main0_def_c00_dtm.2.ftexs" Compressed="false" Version="1" DataHash="SYskdH9PuoIywP+wF9nIgg==" />
@@ -241,11 +241,11 @@
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main1_def_f_c03_bsm.3.ftexs" Compressed="false" Version="1" DataHash="R+ZErJH7M4M4P/NW8k0sPg==" />
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main1_def_f_c04_bsm.2.ftexs" Compressed="false" Version="1" DataHash="3a28BKFnb2RyfxWOj1dqIw==" />
     <Entry FilePath="/Assets/tpp/chara/dlf/Pictures/ins1_main1_def_f_c04_bsm.3.ftexs" Compressed="false" Version="1" DataHash="WnI/djxgI9tJJFHVZ3qJSA==" />
-    <Entry Hash="13074795839151715156" FilePath="3018adf64b354.2.ftexs" Compressed="false" Version="1" DataHash="WKpga2jVLkOHvfL+ulJJMA==" />
-    <Entry Hash="13074705666176856351" FilePath="2af87d742311f.2.ftexs" Compressed="false" Version="1" DataHash="IYMACENQ34V0HBdajeCMTw==" />
-    <Entry Hash="13074449454041534292" FilePath="1c681cdf20f54.2.ftexs" Compressed="false" Version="1" DataHash="kgQoWIOP3Y6fN/7GbzgORA==" />
-    <Entry Hash="6276265816525770580" FilePath="1c681cdf20f54.3.ftexs" Compressed="false" Version="1" DataHash="g7eP9n3Pt8WyHzIWne/JZg==" />
-    <Entry Hash="13074785245533923175" FilePath="2f7e85a916767.2.ftexs" Compressed="false" Version="1" DataHash="cwZuUKcZ7Z0/CasV9kchuA==" />
+    <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/chk0_main0_def_bsm.2.ftexs" Compressed="false" Version="1" DataHash="WKpga2jVLkOHvfL+ulJJMA==" />
+    <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/chk0_main0_def_dtm.2.ftexs" Compressed="false" Version="1" DataHash="IYMACENQ34V0HBdajeCMTw==" />
+    <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/chk0_main0_def_nrm.2.ftexs" Compressed="false" Version="1" DataHash="kgQoWIOP3Y6fN/7GbzgORA==" />
+    <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/chk0_main0_def_nrm.3.ftexs" Compressed="false" Version="1" DataHash="g7eP9n3Pt8WyHzIWne/JZg==" />
+    <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/chk0_main0_def_srm.2.ftexs" Compressed="false" Version="1" DataHash="cwZuUKcZ7Z0/CasV9kchuA==" />
     <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/res1_main0_def_c00_bsm.2.ftexs" Compressed="false" Version="1" DataHash="Yh/UUQXUo1GHI1i/5V5TtQ==" />
     <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/res1_main0_def_c00_bsm.3.ftexs" Compressed="false" Version="1" DataHash="iZS0WbRUFP5HCCcuj4lHxQ==" />
     <Entry FilePath="/Assets/tpp/chara/dlg/Pictures/res1_main0_def_c01_bsm.2.ftexs" Compressed="false" Version="1" DataHash="so1klODkbqhPPFtfNltZVQ==" />
@@ -509,7 +509,7 @@
     <Entry FilePath="/Assets/tpp/item/cbx/Pictures/cbx7_main4_def_c00_bsm.3.ftexs" Compressed="false" Version="1" DataHash="0WiS0PTsiQ1IRhWj1Rvpxg==" />
     <Entry FilePath="/Assets/tpp/item/cbx/Pictures/cbx7_main5_def_c00_bsm.2.ftexs" Compressed="false" Version="1" DataHash="25AamUcZ8DWVwdRhxBnScg==" />
     <Entry FilePath="/Assets/tpp/item/cbx/Pictures/cbx7_main5_def_c00_bsm.3.ftexs" Compressed="false" Version="1" DataHash="DQmVBwzh+/Rmb9dzJibBjQ==" />
-    <Entry Hash="13074691128485243423" FilePath="2a24f05506a1f.2.ftexs" Compressed="false" Version="1" DataHash="8nOkacZQ5Zvl9AwRB+Yr2Q==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_base_management/Pictures/mb_base_sea_arw.2.ftexs" Compressed="false" Version="1" DataHash="8nOkacZQ5Zvl9AwRB+Yr2Q==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_challenge/Pictures/mb_challenge_eff_1.2.ftexs" Compressed="false" Version="1" DataHash="qAuqNC1FtIqny88WgcIl/w==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_challenge/Pictures/mb_challenge_flare.2.ftexs" Compressed="false" Version="1" DataHash="ob8ZSoTIqV9rDSfTG6pagQ==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_challenge/Pictures/mb_challenge_flare.3.ftexs" Compressed="false" Version="1" DataHash="27lYKK65V5b8AZQCJqL+6g==" />
@@ -519,40 +519,40 @@
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_menu/Pictures/mb_topmenu_icon_heli.2.ftexs" Compressed="false" Version="1" DataHash="fPB+oq/GO7Co8AkS4Pe1Nw==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_menu/Pictures/mb_topmenu_icon_heli.3.ftexs" Compressed="false" Version="1" DataHash="s1RN3wb8KFsVmFvRT70MHQ==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_menu/Pictures/mb_topmenu_icon_heli.ftex" Compressed="false" Version="1" DataHash="15YV+axztXEnwhqwTMfB2Q==" />
-    <Entry Hash="13074090411011317736" FilePath="7ff595ab9fe8.2.ftexs" Compressed="false" Version="1" DataHash="MDimPZSXAGKikLIVVZn7Vg==" />
-    <Entry Hash="6275906773495554024" FilePath="7ff595ab9fe8.3.ftexs" Compressed="false" Version="1" DataHash="RtIh2XgKqGb/55KuB4blaw==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_rating/Pictures/ui_mtbs_pf_msk_pfrating.2.ftexs" Compressed="false" Version="1" DataHash="MDimPZSXAGKikLIVVZn7Vg==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_rating/Pictures/ui_mtbs_pf_msk_pfrating.3.ftexs" Compressed="false" Version="1" DataHash="RtIh2XgKqGb/55KuB4blaw==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_staff_management/Pictures/mb_staff_mng_gage_scale_half.2.ftexs" Compressed="false" Version="1" DataHash="90qmIx5ngUimPesUb1Qa5A==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/mb_staff_management/Pictures/mb_staff_mng_gage_scale_half.3.ftexs" Compressed="false" Version="1" DataHash="IVawU+VZhmWE+OVsJ34GpA==" />
-    <Entry Hash="13074890736213695370" FilePath="357d9d1101b8a.2.ftexs" Compressed="false" Version="1" DataHash="G8n2p721ayfndPsPuwHdKg==" />
-    <Entry Hash="6276707098697931658" FilePath="357d9d1101b8a.3.ftexs" Compressed="false" Version="1" DataHash="hkGXn9vRc/rSiKt7X1JuwA==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/result/Pictures/result_bg_event.2.ftexs" Compressed="false" Version="1" DataHash="G8n2p721ayfndPsPuwHdKg==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/result/Pictures/result_bg_event.3.ftexs" Compressed="false" Version="1" DataHash="hkGXn9vRc/rSiKt7X1JuwA==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_select_lang/Pictures/sys_slct_lang_txt.2.ftexs" Compressed="false" Version="1" DataHash="rsHkyQqRU2yGHQ4yrQtqqQ==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_select_lang/Pictures/sys_slct_lang_txt.3.ftexs" Compressed="false" Version="1" DataHash="Sn6SB640rDtAG4zNmD8uCg==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_common.1.ftexs" Compressed="false" Version="1" DataHash="HnKabNctzNpRGMqErRUk2A==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_common.ftex" Compressed="false" Version="1" DataHash="O0yA4xXAdrwfrsXFEsp0bA==" />
-    <Entry Hash="12880883514123467892" FilePath="2174f6c83bc74.1.ftexs" Compressed="false" Version="1" DataHash="cxAGvjrzFmUDKJZnrBZHGQ==" />
-    <Entry Hash="13074538298100399220" FilePath="2174f6c83bc74.2.ftexs" Compressed="false" Version="1" DataHash="BZO2ie5Da9EznG64lsOU2A==" />
-    <Entry Hash="6276354660584635508" FilePath="2174f6c83bc74.3.ftexs" Compressed="false" Version="1" DataHash="fQ0T+wVqTBfuxDLmdnhrMQ==" />
-    <Entry Hash="1543071452218244212" FilePath="2174f6c83bc74.ftex" Compressed="false" Version="1" DataHash="eb6f7iwgxHlxJpBAD5YUeA==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_event.1.ftexs" Compressed="false" Version="1" DataHash="cxAGvjrzFmUDKJZnrBZHGQ==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_event.2.ftexs" Compressed="false" Version="1" DataHash="BZO2ie5Da9EznG64lsOU2A==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_event.3.ftexs" Compressed="false" Version="1" DataHash="fQ0T+wVqTBfuxDLmdnhrMQ==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/sys_tutorial/Pictures/ui_mb_tutorial_bg_event.ftex" Compressed="false" Version="1" DataHash="eb6f7iwgxHlxJpBAD5YUeA==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mark_equip_tag_2_alp.1.ftexs" Compressed="false" Version="1" DataHash="xdMMUYmdRZK7V7vAnzncJw==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mark_equip_tag_2_alp.2.ftexs" Compressed="false" Version="1" DataHash="CiXA2lIduyADbjUvAKEClw==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mark_equip_tag_2_alp.ftex" Compressed="false" Version="1" DataHash="5Ka0EhakK7Cv1xIHCmhokA==" />
     <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mark_equip_tag_alp.2.ftexs" Compressed="false" Version="1" DataHash="MYDWb/XymN7oTtCAhA8h4Q==" />
-    <Entry Hash="13074918935653283145" FilePath="3717f82a47549.2.ftexs" Compressed="false" Version="1" DataHash="iIglcBoMtmBuaNeI+qt3MA==" />
-    <Entry Hash="13074392552073569668" FilePath="192c1485ba584.2.ftexs" Compressed="false" Version="1" DataHash="iIglcBoMtmBuaNeI+qt3MA==" />
-    <Entry Hash="12880383786586703031" FilePath="50cf8a3384b7.1.ftexs" Compressed="false" Version="1" DataHash="kM553DUjCEB61XY9fzco3A==" />
-    <Entry Hash="13074038570563634359" FilePath="50cf8a3384b7.2.ftexs" Compressed="false" Version="1" DataHash="LLpeJU41/yOmPkSQjQLOaQ==" />
-    <Entry Hash="6275854933047870647" FilePath="50cf8a3384b7.3.ftexs" Compressed="false" Version="1" DataHash="GKIpDLNSlaVqXc9UjkHxSA==" />
-    <Entry Hash="1542571724681479351" FilePath="50cf8a3384b7.ftex" Compressed="false" Version="1" DataHash="+vUDad1ZUY7rbCjnrE12zw==" />
-    <Entry Hash="12881242770374573796" FilePath="35e0d49bebee4.1.ftexs" Compressed="false" Version="1" DataHash="Xw5LxPR5ZSyrCgE6Fg5DuQ==" />
-    <Entry Hash="13074897554351505124" FilePath="35e0d49bebee4.2.ftexs" Compressed="false" Version="1" DataHash="L9yNIYt/+W9kaPrgme9CCA==" />
-    <Entry Hash="6276713916835741412" FilePath="35e0d49bebee4.3.ftexs" Compressed="false" Version="1" DataHash="prm00VLyvZ4G0/IZNHsyOw==" />
-    <Entry Hash="1543430708469350116" FilePath="35e0d49bebee4.ftex" Compressed="false" Version="1" DataHash="kN9+04LAoYmB4jxCyZY2qw==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mb_plate_mask.2.ftexs" Compressed="false" Version="1" DataHash="iIglcBoMtmBuaNeI+qt3MA==" />
+    <Entry FilePath="/Assets/tpp/ui/ModelAsset/tpp_common/Pictures/mb_plate_mask_drum.2.ftexs" Compressed="false" Version="1" DataHash="iIglcBoMtmBuaNeI+qt3MA==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_acticon_DataDisc_alp.1.ftexs" Compressed="false" Version="1" DataHash="kM553DUjCEB61XY9fzco3A==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_acticon_DataDisc_alp.2.ftexs" Compressed="false" Version="1" DataHash="LLpeJU41/yOmPkSQjQLOaQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_acticon_DataDisc_alp.3.ftexs" Compressed="false" Version="1" DataHash="GKIpDLNSlaVqXc9UjkHxSA==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_acticon_DataDisc_alp.ftex" Compressed="false" Version="1" DataHash="+vUDad1ZUY7rbCjnrE12zw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_action_walker_alp.1.ftexs" Compressed="false" Version="1" DataHash="Xw5LxPR5ZSyrCgE6Fg5DuQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_action_walker_alp.2.ftexs" Compressed="false" Version="1" DataHash="L9yNIYt/+W9kaPrgme9CCA==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_action_walker_alp.3.ftexs" Compressed="false" Version="1" DataHash="prm00VLyvZ4G0/IZNHsyOw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ActionIcon/hud_action_walker_alp.ftex" Compressed="false" Version="1" DataHash="kN9+04LAoYmB4jxCyZY2qw==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_cb_dpt_icon_cat_a.1.ftexs" Compressed="false" Version="1" DataHash="/DFq2mfKfItaPE7RiIFF/A==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_cb_dpt_icon_cat_a.2.ftexs" Compressed="false" Version="1" DataHash="8ZWIdK2spaP7PkPDkh5tVQ==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_cb_dpt_icon_cat_a.ftex" Compressed="false" Version="1" DataHash="AQYYQ2w/XZ5FmYr+0iGu/w==" />
-    <Entry Hash="12881396255160672106" FilePath="3e9a53fe61f6a.1.ftexs" Compressed="false" Version="1" DataHash="3gG6+dpaZPz6AZjEoj4TiQ==" />
-    <Entry Hash="13075051039137603434" FilePath="3e9a53fe61f6a.2.ftexs" Compressed="false" Version="1" DataHash="sv8rpm+M9mP6CbjyG+te9Q==" />
-    <Entry Hash="1543584193255448426" FilePath="3e9a53fe61f6a.ftex" Compressed="false" Version="1" DataHash="LOOVRTFoEI+VFbcJvvYRgg==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_changelist_icon_cat_a.1.ftexs" Compressed="false" Version="1" DataHash="3gG6+dpaZPz6AZjEoj4TiQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_changelist_icon_cat_a.2.ftexs" Compressed="false" Version="1" DataHash="sv8rpm+M9mP6CbjyG+te9Q==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_changelist_icon_cat_a.ftex" Compressed="false" Version="1" DataHash="LOOVRTFoEI+VFbcJvvYRgg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_fobmsn_icon_cat_a.1.ftexs" Compressed="false" Version="1" DataHash="WGPquMrhknh9LoJMRruHCA==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_fobmsn_icon_cat_a.2.ftexs" Compressed="false" Version="1" DataHash="xj5YAAJ8IvCz5rjUF5wtdQ==" />
     <Entry FilePath="/Assets/tpp/ui/texture/CategoryIcon/mb_fobmsn_icon_cat_a.ftex" Compressed="false" Version="1" DataHash="GvA6MtWBtVWulEC1kOwavQ==" />
@@ -745,27 +745,27 @@
     <Entry FilePath="/Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sr06_00_10_alp.1.ftexs" Compressed="false" Version="1" DataHash="GKpz3B1D3o0T5fcOlQoDdA==" />
     <Entry FilePath="/Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sr06_00_10_alp.2.ftexs" Compressed="false" Version="1" DataHash="KU/nSrAtpfUrOpSr+F4wsQ==" />
     <Entry FilePath="/Assets/tpp/ui/texture/EquipIcon/weapon/ui_wp_sr06_00_10_alp.ftex" Compressed="false" Version="1" DataHash="v7qCzjjDcgXjGidepwEx+A==" />
-    <Entry Hash="12881194629188425170" FilePath="332448b7215d2.1.ftexs" Compressed="false" Version="1" DataHash="X1MFCDIf9R/mnY4xRnTBQQ==" />
-    <Entry Hash="13074849413165356498" FilePath="332448b7215d2.2.ftexs" Compressed="false" Version="1" DataHash="jVt9T1NUMxOxPnigilD4Sw==" />
-    <Entry Hash="1543382567283201490" FilePath="332448b7215d2.ftex" Compressed="false" Version="1" DataHash="LyV1L+0PuASW2NxrwJgbXg==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ImageFont/font_special_mark_alp.1.ftexs" Compressed="false" Version="1" DataHash="X1MFCDIf9R/mnY4xRnTBQQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ImageFont/font_special_mark_alp.2.ftexs" Compressed="false" Version="1" DataHash="jVt9T1NUMxOxPnigilD4Sw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/ImageFont/font_special_mark_alp.ftex" Compressed="false" Version="1" DataHash="LyV1L+0PuASW2NxrwJgbXg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_alp.1.ftexs" Compressed="false" Version="1" DataHash="z35h2vSNJ2pbojT7tnDAJw==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_alp.2.ftexs" Compressed="false" Version="1" DataHash="zJ3exuaHdPhytanwZ74n5Q==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_alp.ftex" Compressed="false" Version="1" DataHash="U5MwcnE18XMNcXLdqYuL2A==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_ene_alp.1.ftexs" Compressed="false" Version="1" DataHash="3ioceTt1X2DpMheFXcysjA==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_ene_alp.2.ftexs" Compressed="false" Version="1" DataHash="AxF5kNTBDz6mzxARaoDDcg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/mecha/icon/ui_mgm_ene_alp.ftex" Compressed="false" Version="1" DataHash="KrRRvPO9BTdTLp+olGjFkg==" />
-    <Entry Hash="12880832956070993253" FilePath="1e953f5c19d65.1.ftexs" Compressed="false" Version="1" DataHash="ClTeE5nx7TR/xQf0KHLClw==" />
-    <Entry Hash="13074487740047924581" FilePath="1e953f5c19d65.2.ftexs" Compressed="false" Version="1" DataHash="nOviOI0296N+AewPOHxD1g==" />
-    <Entry Hash="1543020894165769573" FilePath="1e953f5c19d65.ftex" Compressed="false" Version="1" DataHash="PYO9/it2fZX3Il+6CX6Yag==" />
-    <Entry Hash="12880486646886179953" FilePath="ae5c91d02471.1.ftexs" Compressed="false" Version="1" DataHash="VfY1mptANZbRFikUleZ/og==" />
-    <Entry Hash="13074141430863111281" FilePath="ae5c91d02471.2.ftexs" Compressed="false" Version="1" DataHash="djn/ywmWeFSa7FgnsSxTQw==" />
-    <Entry Hash="1542674584980956273" FilePath="ae5c91d02471.ftex" Compressed="false" Version="1" DataHash="AIIwpJ8ojmaFqH0Pqg9QXg==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_atk_alp.1.ftexs" Compressed="false" Version="1" DataHash="ClTeE5nx7TR/xQf0KHLClw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_atk_alp.2.ftexs" Compressed="false" Version="1" DataHash="nOviOI0296N+AewPOHxD1g==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_atk_alp.ftex" Compressed="false" Version="1" DataHash="PYO9/it2fZX3Il+6CX6Yag==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_def_alp.1.ftexs" Compressed="false" Version="1" DataHash="VfY1mptANZbRFikUleZ/og==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_def_alp.2.ftexs" Compressed="false" Version="1" DataHash="djn/ywmWeFSa7FgnsSxTQw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_item_missile_def_alp.ftex" Compressed="false" Version="1" DataHash="AIIwpJ8ojmaFqH0Pqg9QXg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_1503_alp.1.ftexs" Compressed="false" Version="1" DataHash="HAfCF2PRPqPBS01ZluprqA==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_1503_alp.2.ftexs" Compressed="false" Version="1" DataHash="5WU9f93Ez2nZAJxYawB8qQ==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_1503_alp.ftex" Compressed="false" Version="1" DataHash="ft50iF7Oqx7xbcl1fPR4AA==" />
-    <Entry Hash="12881111894810846190" FilePath="2e705724263ee.1.ftexs" Compressed="false" Version="1" DataHash="CUN//la6BLQ65NyYzaOnIQ==" />
-    <Entry Hash="13074766678787777518" FilePath="2e705724263ee.2.ftexs" Compressed="false" Version="1" DataHash="zTgOtQutmLpD+1RuZWKydw==" />
-    <Entry Hash="1543299832905622510" FilePath="2e705724263ee.ftex" Compressed="false" Version="1" DataHash="8sBl43Ndnwb5Z5ayOCPb/A==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_mbcoin_alp.1.ftexs" Compressed="false" Version="1" DataHash="CUN//la6BLQ65NyYzaOnIQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_mbcoin_alp.2.ftexs" Compressed="false" Version="1" DataHash="zTgOtQutmLpD+1RuZWKydw==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/Resource/resource/icon/ui_mt_mbcoin_alp.ftex" Compressed="false" Version="1" DataHash="8sBl43Ndnwb5Z5ayOCPb/A==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Shop/ui_shop_dev_11081.1.ftexs" Compressed="false" Version="1" DataHash="YSJil4CJka77mCFzBUmEOg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Shop/ui_shop_dev_11081.2.ftexs" Compressed="false" Version="1" DataHash="xUrujN7NyieRHsC+vKCAIA==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Shop/ui_shop_dev_11081.3.ftexs" Compressed="false" Version="1" DataHash="b74aUBfzx+mNM2xpH47Ueg==" />
@@ -946,8 +946,8 @@
     <Entry FilePath="/Assets/tpp/ui/texture/Terop/terop_fiction_cht_alp_nmp.ftex" Compressed="false" Version="1" DataHash="JdapFRcUx0Yrw/VPUHwBCg==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Terop/terop_fiction_kor_alp_nmp.1.ftexs" Compressed="false" Version="1" DataHash="RHoDFHA4yRgxdLmAvuPoww==" />
     <Entry FilePath="/Assets/tpp/ui/texture/Terop/terop_fiction_kor_alp_nmp.ftex" Compressed="false" Version="1" DataHash="/+xZkhR4BjYv3EOt33YUuw==" />
-    <Entry Hash="13074365111178254970" FilePath="179cc338a5a7a.2.ftexs" Compressed="false" Version="1" DataHash="p/+OanSSVSgafwH1q0AsqQ==" />
-    <Entry Hash="6276181473662491258" FilePath="179cc338a5a7a.3.ftexs" Compressed="false" Version="1" DataHash="hTJxFBvfS3EcZOSTBcRQVQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/common/cmn_ui_frame_1.2.ftexs" Compressed="false" Version="1" DataHash="p/+OanSSVSgafwH1q0AsqQ==" />
+    <Entry FilePath="/Assets/tpp/ui/texture/common/cmn_ui_frame_1.3.ftexs" Compressed="false" Version="1" DataHash="hTJxFBvfS3EcZOSTBcRQVQ==" />
     <Entry FilePath="/Assets/tpp/weapon/amo/Pictures/am07_main3_def_c00_bsm.2.ftexs" Compressed="false" Version="1" DataHash="PrP3/moLIcAhMEOELIHR7g==" />
     <Entry FilePath="/Assets/tpp/weapon/amo/Pictures/am07_main3_def_c00_bsm.3.ftexs" Compressed="false" Version="1" DataHash="UckGTPakJ6nGDjVIwIIfZQ==" />
     <Entry FilePath="/Assets/tpp/weapon/amo/Pictures/am07_main4_def_c00_bsm.2.ftexs" Compressed="false" Version="1" DataHash="PqBlYX5zdeIwO88LYCqTPg==" />
