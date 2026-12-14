@@ -25319,8 +25319,8 @@ b01e2a13812a.3.ftexs
 /Assets/tpp/weapon/put/Pictures/pt01_main0_def_nrm.3.ftexs
 /Assets/tpp/weapon/put/Pictures/pt01_main0_def_srm.2.ftexs
 /Assets/tpp/weapon/put/Pictures/pt01_main0_def_srm.3.ftexs
-5453a17342f1.2.ftexs
-5453a17342f1.3.ftexs
+Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.2.ftexs
+Assets/tpp/weapon/put/Pictures/pt01_main1_def_c00_bsm.3.ftexs
 /Assets/tpp/weapon/put/Pictures/pt02_main0_def_c00_bsm.2.ftexs
 /Assets/tpp/weapon/put/Pictures/pt02_main0_def_c00_bsm.3.ftexs
 /Assets/tpp/weapon/put/Pictures/pt02_main0_def_nrm.2.ftexs
